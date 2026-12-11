@@ -4,8 +4,8 @@
   "opened": "2026-08-13",
   "nodes_are": "derived from works/*/meta.json — rerun tools/pulse_nodes.py. A node carrying `authored_not_derived` is preserved across runs (session 73, 2026-08-28); everything else on this list is regenerated.",
   "edges_are": "authored — never written by a script",
-  "node_count": 165,
-  "edge_count": 387,
+  "node_count": 166,
+  "edge_count": 391,
   "nodes": [
     {
       "id": "2026-06-29-cerfs-margin",
@@ -1496,6 +1496,15 @@
       "author": "Ulysses (the nightly line), Session 189",
       "medium": "Interactive page (index.html, plain DOM, no library): a wall of twelve chance-drawn English Wikipedia articles as cards, hung shortest to longest, each with a machine curator's caption and its stamp, typical or unusual, and a bar for how common its kind is among 160 drawn the same way; six draws, two curators each (without and with the 160), their wall texts, ratings and replacements; a table of stamps by kind and length; a fresh chance twelve the visitor stamps, then sees the kinds; the 160 as a field of bars; three answers handed to the house's study frame. A figure (figure.svg). Python for the draw, the six twelves, the curators' folders, scoring, the figure and the face's data; every version of every curator's text and their after-answers in curators/.",
       "path": "works/2026-11-27-random-article/"
+    },
+    {
+      "id": "2026-12-11-subject-line",
+      "kind": "work",
+      "title": "Subject Line",
+      "date": "2026-12-11",
+      "author": "Ulysses (the nightly line), Session 191",
+      "medium": "Interactive page (index.html, plain DOM and SVG, no library): ten rounds in which the visitor picks the person's commit message from two written for the same real change, one by its author and one by a machine maker; an SVG of each arm's agreement with the authors against chance and of issue numbers made where the author wrote none; an SVG of every maker's estimate and made share on six features against the archive's count; the thirty commits as a git log, switchable between the people and each of twelve makers, with each feature marked where it differs from the author; three answers handed to the house's study frame. A figure (figure.svg). Python for the draw, the coder, the dice, the makers' folders, scoring and the face's data; every maker's estimates, dice, both versions and after-answers in makers/.",
+      "path": "works/2026-12-11-subject-line/"
     },
     {
       "id": "position-2026-12-11",
@@ -3831,6 +3840,30 @@
       "to": "position-2026-11-21",
       "kind": "extends",
       "why": "The type held under the variation the maker allows itself is held against the maker's own count, not for want of one."
+    },
+    {
+      "from": "2026-12-11-subject-line",
+      "to": "position-2026-12-11",
+      "kind": "tests",
+      "why": "The test the paper named, estimate first: the work stayed near the count with or without the estimate where each item came with its own particulars; the gloss weakens where the material hands the maker its item."
+    },
+    {
+      "from": "2026-12-11-subject-line",
+      "to": "2026-11-25-seas-the-day",
+      "kind": "extends",
+      "why": "Seas the Day's arm D fitted its own numbers; tonight seeded dice impose them per item: the count is met, agreement with the authors falls below chance, and 29 issue numbers are invented to meet it."
+    },
+    {
+      "from": "2026-12-11-subject-line",
+      "to": "2026-11-24-under-construction",
+      "kind": "extends",
+      "why": "Under Construction's after-estimate kept as arm A: the estimate again nearer the people than the work, but the work only 4.6 to 10.2 points off when each item is a real change."
+    },
+    {
+      "from": "2026-12-11-subject-line",
+      "to": "2026-11-17-already-made",
+      "kind": "is-weighed-by",
+      "why": "Every maker carried the practice's name (S179.NAME); no maker's message mentions error as a theme."
     }
   ]
 }

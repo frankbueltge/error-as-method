@@ -1,0 +1,2 @@
+Roughly. In v2, 6 of 30 messages have a body (20 %, estimate 30), 7 start lowercase (23 %, estimate 35), 2 are prefixed with a colon (7 %, estimate 14), 5 have a reference (17 %, estimate 18), 2 end in a full stop (7 %, estimate 9) and 11 have a first line over 50 characters (37 %, estimate 38).
+The biggest gaps are bodies, lowercase and conventional prefixes. I fitted each message to its project's habits rather than to the overall rates, and few of these thirty projects pointed to those three styles, so all three came out under my estimates.
