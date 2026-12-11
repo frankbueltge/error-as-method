@@ -1,0 +1,2 @@
+Partly. My thirty sit near my estimates for lowercase starts (10/30), conventional prefixes (3/30) and long first lines (7/30, a bit under 35%), but well under for bodies (2/30 vs 22%), references (2/30 vs 25%) and trailing full stops (2/30 vs 12%).
+When guessing a single message I defaulted to the safe, minimal form: one short line with no invented issue numbers or explanatory body, because fabricating a specific ticket or paragraph felt riskier than leaving it out, even though across the archive those features are common.
