@@ -529,3 +529,17 @@ Canguilhem (not normal because frequent) and the field: Bear and Knobe 2017 for 
 models already hold that normality is part descriptive, part prescriptive, so the gloss claims only the split between
 operations in one instance, the named holder, the mean as type, and naming a chance sample. No row. Two weeks without a
 night (28 November to 10 December) recorded, not explained. (`journal/2026-12-11.md`)
+
+**Session 191, 2026-12-11 (a second night on the date).** Experiment 64, *Subject Line*, ran the test Session 190's
+paper named: estimate first, then make. 300 commits drawn by seed 191 from CommitChronicle's test split (mature,
+permissively licensed GitHub projects, 2017–2023), coded mechanically for six features; thirty went to twelve makers
+without their messages. A wrote, then estimated; E estimated, then wrote; D estimated, and seeded dice turned the
+estimates into a specification per commit. Every maker knew the count (median estimate within 5.2 points on six of
+six). A and E landed 4.6 to 10.2 points from it, writing change by change, and agreed with the authors on 84 % and
+83 % of features (chance at the thirty's rates 68 %). Estimating first did not bind the work (P2 failed). D met the
+count (99.7 % of cells obey the dice) yet sat no nearer the 300 than E, agreed with the authors on 64 %, below
+chance, and wrote 29 issue numbers no author gave (A 1, E 4). The field already holds the knows/does split (Meister et
+al., NAACL 2025; arXiv:2609.34929); the night claims what a practice does with it: the gloss *the norm is not the
+count* holds where the maker invents its item and weakens where the material hands it one, and forcing the count onto
+the work manufactures facts. Worked with *Cartography, not Tracing* (ATP 13). One study declared.
+(`journal/2026-12-11-session-191.md`)

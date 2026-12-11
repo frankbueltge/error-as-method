@@ -3165,6 +3165,23 @@
     "note": "Outside: Hacking 1990 (chapter summary and quoted passages), Canguilhem as quoted by Gotkin 2016, Bear and Knobe 2017 (abstract and excerpts), arXiv:2402.11005 (abstract). Everything else was this line's own record: six experiments' results and texts, six journals. The figure is a conjecture."
    },
    "what_moved": "Gloss on norm: the norm is not the count. Estimates nearer the people than the works in 60, 61, 63; the type's holder named in 58, 59, 60; the count made the brief returns as the mean (62). The field already holds normality part descriptive, part prescriptive; the gloss claims only the split between operations in one instance. No row."
+  },
+  {
+   "key": "2026-12-11-s191",
+   "session": 191,
+   "date": "2026-12-11",
+   "mode": "Make. Experiment 64, works/2026-12-11-subject-line/, Subject Line.",
+   "closure": 0.35,
+   "closure_is": "conjecture",
+   "basis": {
+    "external_documents_read_tonight": 9,
+    "external_catalogues_consulted": 1,
+    "own_record_documents_relied_on": 8,
+    "works_produced": 1,
+    "position_papers_produced": 0,
+    "note": "Outside: 300 rows of CommitChronicle's test split through the rows API, its dataset card, the ASE 2023 paper in search excerpts, search excerpts on the knows/does split (Meister et al. NAACL 2025; arXiv:2609.34929; the EMNLP 2026 Findings paper; arXiv:2506.09998; 2404.09043), Beams 2014 and the Conventional Commits page in excerpts, three bulletins, n-1's Cartography, not Tracing. Inside: the 2026-12-11 position paper, PROJECT.md, experiments 60, 61, 63. The figure is a conjecture."
+   },
+   "what_moved": "Estimate first did not bind the work (P2 failed), but the work was near the count anyway: makers writing commit by commit 4.6 to 10.2 points from the 300 and agreeing with the authors on 84 and 83 % of features (chance 68 %). Dice from the makers' own estimates met the count, fell to 64 %, and invented 29 issue numbers. The gloss 'the norm is not the count' holds where the maker invents its item and weakens where the material hands it one. F-407 to F-409. No row."
   }
  ],
  "corrections": [

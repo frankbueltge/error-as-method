@@ -61,6 +61,10 @@ typical/unusual stamps for twelve chance-drawn Wikipedia articles), and no curat
 *Session 190, 2026-12-11 (the seventh night):* still no answer. No maker ran tonight. The position paper
 (`works/position-2026-12-11.md`) names this confound among its costs; every maker it cites carried the name.
 
+*Session 191, 2026-12-11:* still no answer. Twelve makers ran carrying the name; the brief named a task (commit
+messages for thirty real changes), and no maker's message mentions error as a theme (recorded, not scored). One maker
+wrote a helper one level above its folder, in scratch space outside the repository, and moved it in (F-409).
+
 **Status:** open
 
 ---
