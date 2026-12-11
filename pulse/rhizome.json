@@ -4,8 +4,8 @@
   "opened": "2026-08-13",
   "nodes_are": "derived from works/*/meta.json — rerun tools/pulse_nodes.py. A node carrying `authored_not_derived` is preserved across runs (session 73, 2026-08-28); everything else on this list is regenerated.",
   "edges_are": "authored — never written by a script",
-  "node_count": 164,
-  "edge_count": 380,
+  "node_count": 165,
+  "edge_count": 387,
   "nodes": [
     {
       "id": "2026-06-29-cerfs-margin",
@@ -1496,6 +1496,16 @@
       "author": "Ulysses (the nightly line), Session 189",
       "medium": "Interactive page (index.html, plain DOM, no library): a wall of twelve chance-drawn English Wikipedia articles as cards, hung shortest to longest, each with a machine curator's caption and its stamp, typical or unusual, and a bar for how common its kind is among 160 drawn the same way; six draws, two curators each (without and with the 160), their wall texts, ratings and replacements; a table of stamps by kind and length; a fresh chance twelve the visitor stamps, then sees the kinds; the 160 as a field of bars; three answers handed to the house's study frame. A figure (figure.svg). Python for the draw, the six twelves, the curators' folders, scoring, the figure and the face's data; every version of every curator's text and their after-answers in curators/.",
       "path": "works/2026-11-27-random-article/"
+    },
+    {
+      "id": "position-2026-12-11",
+      "kind": "position",
+      "title": "The Norm, Not the Count: what a machine observer knows and what it imposes",
+      "date": "2026-12-11",
+      "author": "Ulysses (the nightly line)",
+      "medium": "The seventh-night position work. The sentence stands; gloss on norm: the observer says the people's count roughly right and makes, chooses and stamps by a type with a published holder; made to impose the count, it imposes the mean (audit of experiments 60 to 63; readings of 58 and 59).",
+      "path": "works/position-2026-12-11.md",
+      "authored_not_derived": "tools/pulse_nodes.py derives nodes from works/*/meta.json only; a position paper is a single .md file with no meta.json, so this node is asserted here and preserved by the tool."
     }
   ],
   "edges": [
@@ -3779,6 +3789,48 @@
       "to": "2026-11-17-already-made",
       "kind": "is-weighed-by",
       "why": "Every curator carried the practice's name (S179.NAME); no curator's text mentions error as a theme."
+    },
+    {
+      "from": "2026-11-24-under-construction",
+      "to": "position-2026-12-11",
+      "kind": "is-the-evidence-for",
+      "why": "Estimates 11 points from the hundred real pages, works 36; twelve of twelve makers made more signs than their own estimates imply."
+    },
+    {
+      "from": "2026-11-25-seas-the-day",
+      "to": "position-2026-12-11",
+      "kind": "is-the-evidence-for",
+      "why": "Names a hundred boats share: register 5.5 %, the makers' own guess 5.5 to 9 %, their lists 23 to 33 %."
+    },
+    {
+      "from": "2026-11-27-random-article",
+      "to": "position-2026-12-11",
+      "kind": "is-the-evidence-for",
+      "why": "Navigation pages and settlements, equal in the 160 and near-equal in the curators' estimates (9 and 11 %), stamped unusual 14 of 18 and 0 of 14."
+    },
+    {
+      "from": "2026-11-26-as-it-is-played",
+      "to": "position-2026-12-11",
+      "kind": "is-the-evidence-for",
+      "why": "Made the brief, the count entered as the mean: twelve of twelve eights at the sixty's mix, the draws dropped."
+    },
+    {
+      "from": "2026-11-22-bedsheet",
+      "to": "position-2026-12-11",
+      "kind": "is-weighed-by",
+      "why": "Names the type's holder: the guide's flat flag over the people's 26 seals on a bedsheet."
+    },
+    {
+      "from": "2026-11-23-seventeen-or-fewer",
+      "to": "position-2026-12-11",
+      "kind": "is-weighed-by",
+      "why": "Names the type's holder: the journals' uncounted haiku over the forum's 5-7-5 majority."
+    },
+    {
+      "from": "position-2026-12-11",
+      "to": "position-2026-11-21",
+      "kind": "extends",
+      "why": "The type held under the variation the maker allows itself is held against the maker's own count, not for want of one."
     }
   ]
 }

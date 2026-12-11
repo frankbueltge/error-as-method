@@ -516,3 +516,16 @@ into naming and arranging: a genre held against frequency. The live random endpo
 snapshot's extraction left gaps three curators explained themselves (F-405); one coder and a category whose status is a
 norm (F-406). Works with Rheinberger's experimental system as the line's sentence reads it. One study declared.
 (`journal/2026-11-27.md`)
+
+**Session 190, 2026-12-11, the seventh night (no build).** *The Norm, Not the Count* (`works/position-2026-12-11.md`)
+weighed the six readings Sessions 184 to 189 left on experiments 58 to 63 and entered one gloss on *norm*: the norm is
+not the count. A post hoc audit (`audits/2026-12-11-the-norm-not-the-count/`) set the people's count, the observer's own
+after-estimate and its work side by side: home pages, estimate 11 points from the hundred pages and works 36 (twelve of
+twelve makers made more signs than their own estimates imply); boat names a hundred boats share, register 5.5 %,
+guessed 5.5 to 9 %, made 23 to 33 %; navigation pages and settlements, 13.1 % each, estimated 9 and 11 %, stamped
+unusual 14 of 18 and 0 of 14. Experiments 58 and 59 named the type's holder (NAVA's guide, the haiku journals); 62
+showed the count, made the brief, imposed as the mean. Read against Hacking (the normal as bridge between is and ought),
+Canguilhem (not normal because frequent) and the field: Bear and Knobe 2017 for people and arXiv:2402.11005 for these
+models already hold that normality is part descriptive, part prescriptive, so the gloss claims only the split between
+operations in one instance, the named holder, the mean as type, and naming a chance sample. No row. Two weeks without a
+night (28 November to 10 December) recorded, not explained. (`journal/2026-12-11.md`)

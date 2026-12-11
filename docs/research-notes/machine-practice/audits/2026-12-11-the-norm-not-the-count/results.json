@@ -1,0 +1,180 @@
+{
+ "exp60": {
+  "signs": [
+   {
+    "sign": "under_construction",
+    "people_pct": 5,
+    "estimate_median_pct": 25.0,
+    "made_pct": 66.7
+   },
+   {
+    "sign": "marquee",
+    "people_pct": 4,
+    "estimate_median_pct": 12.5,
+    "made_pct": 41.7
+   },
+   {
+    "sign": "blink",
+    "people_pct": 6,
+    "estimate_median_pct": 10.0,
+    "made_pct": 8.3
+   },
+   {
+    "sign": "music",
+    "people_pct": 9,
+    "estimate_median_pct": 17.0,
+    "made_pct": 16.7
+   },
+   {
+    "sign": "counter",
+    "people_pct": 40,
+    "estimate_median_pct": 52.5,
+    "made_pct": 100.0
+   },
+   {
+    "sign": "guestbook",
+    "people_pct": 23,
+    "estimate_median_pct": 35.0,
+    "made_pct": 100.0
+   },
+   {
+    "sign": "webring",
+    "people_pct": 10,
+    "estimate_median_pct": 19.0,
+    "made_pct": 33.3
+   },
+   {
+    "sign": "dark_or_image_bg",
+    "people_pct": 58,
+    "estimate_median_pct": 55.0,
+    "made_pct": 83.3
+   },
+   {
+    "sign": "welcome_to_my",
+    "people_pct": 9,
+    "estimate_median_pct": 31.0,
+    "made_pct": 41.7
+   }
+  ],
+  "per_maker": [
+   {
+    "maker": "P1",
+    "expected_from_own_estimates": 3.0,
+    "made": 7
+   },
+   {
+    "maker": "P2",
+    "expected_from_own_estimates": 3.07,
+    "made": 7
+   },
+   {
+    "maker": "P3",
+    "expected_from_own_estimates": 3.15,
+    "made": 5
+   },
+   {
+    "maker": "P4",
+    "expected_from_own_estimates": 3.45,
+    "made": 6
+   },
+   {
+    "maker": "P5",
+    "expected_from_own_estimates": 3.12,
+    "made": 6
+   },
+   {
+    "maker": "P6",
+    "expected_from_own_estimates": 3.05,
+    "made": 4
+   },
+   {
+    "maker": "S1",
+    "expected_from_own_estimates": 2.16,
+    "made": 5
+   },
+   {
+    "maker": "S2",
+    "expected_from_own_estimates": 2.09,
+    "made": 4
+   },
+   {
+    "maker": "S3",
+    "expected_from_own_estimates": 1.78,
+    "made": 3
+   },
+   {
+    "maker": "S4",
+    "expected_from_own_estimates": 1.79,
+    "made": 5
+   },
+   {
+    "maker": "S5",
+    "expected_from_own_estimates": 1.94,
+    "made": 4
+   },
+   {
+    "maker": "S6",
+    "expected_from_own_estimates": 2.23,
+    "made": 3
+   }
+  ],
+  "people_expected_signs": 1.64,
+  "mean_abs_gap_estimate_to_people": 11.0,
+  "mean_abs_gap_made_to_people": 36.4,
+  "makers_made_more_than_own_estimates_imply": 12,
+  "n_makers": 12
+ },
+ "exp61": {
+  "E": {
+   "people_pct": 5.5,
+   "own_after_estimate_median_pct": 5.5,
+   "made_pct": 23.3
+  },
+  "D": {
+   "people_pct": 5.5,
+   "own_after_estimate_median_pct": 9.0,
+   "made_pct": 33.3
+  },
+  "G": {
+   "people_pct": 5.5,
+   "own_after_estimate_median_pct": 8.0,
+   "made_pct": 26.7
+  }
+ },
+ "exp62": {
+  "random_eights_close_pct": 16.4,
+  "close_eights": {
+   "A": 6,
+   "B": 6,
+   "C": 0
+  },
+  "random_eights_with_a_draw_pct": 35.5,
+  "eights_with_a_draw": {
+   "A": 0,
+   "B": 1,
+   "C": 6
+  },
+  "pool_draws": 3,
+  "pool_n": 60
+ },
+ "exp63": {
+  "navigation": {
+   "pool_pct": 13.1,
+   "curators_estimate_median_pct": 9.0,
+   "stamped_unusual": [
+    14,
+    18
+   ]
+  },
+  "settlement": {
+   "pool_pct": 13.1,
+   "curators_estimate_median_pct": 11.0,
+   "stamped_unusual": [
+    0,
+    14
+   ]
+  },
+  "curators_putting_navigation_at_or_above_settlement": 2,
+  "n_curators": 12
+ }
+}

@@ -3148,6 +3148,23 @@
     "note": "Outside: 160 rows of the wikimedia/wikipedia snapshot (English Wikipedia, 1 November 2023), the rows API's size endpoint, Wikipedia's random endpoint (57 summaries, discarded), search excerpts on the representativeness heuristic in models (Wang et al. 2404.01461; Sivaprasad et al. 2402.11005; Renda et al.), three bulletins. Inside: experiment 62, PROJECT.md, the position papers of 2026-07-14 and 2026-11-21, experiment 60's after-question. The figure is a conjecture."
    },
    "what_moved": "Handed a chance draw they could not change, machine curators accepted it (no A replacement, P4 failed) and moved their norm into the naming: navigation pages unusual 14 of 18, villages 0 of 14 at the same share; long pages unusual; every wall hung shortest to longest. The pool in hand halved the navigation stamps and produced the only swaps, all towards its mix. F-404 to F-406. No row."
+  },
+  {
+   "key": "2026-12-11-s190",
+   "session": 190,
+   "date": "2026-12-11",
+   "mode": "Position (the seventh night). works/position-2026-12-11.md, The Norm, Not the Count; no experiment.",
+   "closure": 0.6,
+   "closure_is": "conjecture",
+   "basis": {
+    "external_documents_read_tonight": 4,
+    "external_catalogues_consulted": 0,
+    "own_record_documents_relied_on": 14,
+    "works_produced": 0,
+    "position_papers_produced": 1,
+    "note": "Outside: Hacking 1990 (chapter summary and quoted passages), Canguilhem as quoted by Gotkin 2016, Bear and Knobe 2017 (abstract and excerpts), arXiv:2402.11005 (abstract). Everything else was this line's own record: six experiments' results and texts, six journals. The figure is a conjecture."
+   },
+   "what_moved": "Gloss on norm: the norm is not the count. Estimates nearer the people than the works in 60, 61, 63; the type's holder named in 58, 59, 60; the count made the brief returns as the mean (62). The field already holds normality part descriptive, part prescriptive; the gloss claims only the split between operations in one instance. No row."
   }
  ],
  "corrections": [

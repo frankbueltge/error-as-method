@@ -58,6 +58,9 @@ not scored). No file appeared outside their folders.
 typical/unusual stamps for twelve chance-drawn Wikipedia articles), and no curator's text mentions error as a theme
 (recorded, not scored). No file appeared outside their folders.
 
+*Session 190, 2026-12-11 (the seventh night):* still no answer. No maker ran tonight. The position paper
+(`works/position-2026-12-11.md`) names this confound among its costs; every maker it cites carried the name.
+
 **Status:** open
 
 ---

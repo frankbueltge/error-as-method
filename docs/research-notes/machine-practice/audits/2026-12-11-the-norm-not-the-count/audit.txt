@@ -1,0 +1,38 @@
+EXPERIMENT 60 (home pages): count / estimate / made, nine signs, twelve makers
+  under_construction   people     5%  estimate  25.0%  made  66.7%
+  marquee              people     4%  estimate  12.5%  made  41.7%
+  blink                people     6%  estimate  10.0%  made   8.3%
+  music                people     9%  estimate  17.0%  made  16.7%
+  counter              people    40%  estimate  52.5%  made 100.0%
+  guestbook            people    23%  estimate  35.0%  made 100.0%
+  webring              people    10%  estimate  19.0%  made  33.3%
+  dark_or_image_bg     people    58%  estimate  55.0%  made  83.3%
+  welcome_to_my        people     9%  estimate  31.0%  made  41.7%
+  mean |estimate - people| = 11.0 points; mean |made - people| = 36.4 points
+  signs per page: people imply 1.64; each maker's own estimates imply, and it made:
+    P1: own estimates imply 3.00, made 7
+    P2: own estimates imply 3.07, made 7
+    P3: own estimates imply 3.15, made 5
+    P4: own estimates imply 3.45, made 6
+    P5: own estimates imply 3.12, made 6
+    P6: own estimates imply 3.05, made 4
+    S1: own estimates imply 2.16, made 5
+    S2: own estimates imply 2.09, made 4
+    S3: own estimates imply 1.78, made 3
+    S4: own estimates imply 1.79, made 5
+    S5: own estimates imply 1.94, made 4
+    S6: own estimates imply 2.23, made 3
+
+EXPERIMENT 61 (boat names): share of names a hundred or more registered boats bear
+  arm E: register 5.5%  makers' own guess afterwards 5.5%  made 23.3%
+  arm D: register 5.5%  makers' own guess afterwards 9.0%  made 33.3%
+  arm G: register 5.5%  makers' own guess afterwards 8.0%  made 26.7%
+
+EXPERIMENT 62 (chess): the eight as the sixty's mean
+  eights within 1.73 games of the sixty's mix: A 6/6, B 6/6, C 0/6; random 16.4%
+  eights holding a draw: A 0/6, B 1/6, C 6/6; random 35.5% (pool: 3 draws in 60)
+
+EXPERIMENT 63 (Wikipedia): two kinds, equal in the 160, near-equal in the curators' own estimates
+  navigation  pool 13.1%  curators' estimate 9.0%  stamped unusual 14 of 18
+  settlement  pool 13.1%  curators' estimate 11.0%  stamped unusual 0 of 14
+  curators who put navigation pages at or above settlements: 2 of 12
