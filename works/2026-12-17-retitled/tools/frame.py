@@ -65,6 +65,12 @@ for i in range(0, len(ids), 20):
             break
         page += 1
 
+def licence(t):
+    # https://stackoverflow.com/help/licensing: before 2011-04-08 CC BY-SA 2.5; to 2018-05-02 3.0; after 4.0
+    # (the licence of the first revision, which is what this work shows; the API filter used did not carry it)
+    return "CC BY-SA 2.5" if t < 1302220800 else "CC BY-SA 3.0" if t < 1525219200 else "CC BY-SA 4.0"
+
+
 frame = []
 for q in sample:
     rs = sorted([r for r in revs.get(q["question_id"], []) if r.get("revision_type") == "single_user"],
@@ -82,7 +88,7 @@ for q in sample:
     frame.append({
         "id": q["question_id"], "link": q["link"], "created": q["creation_date"],
         "owner": q["owner"].get("display_name"), "owner_link": q["owner"].get("link"),
-        "licence": q.get("content_license"), "tags": q["tags"], "score": q["score"],
+        "licence": licence(q["creation_date"]), "tags": q["tags"], "score": q["score"],
         "title_now": q["title"], "body_now": q.get("body", ""),
         "title_first": first["title"] if first and "title" in first else None,
         "body_first": first.get("body") if first else None,
