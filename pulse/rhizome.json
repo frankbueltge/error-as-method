@@ -4,8 +4,8 @@
   "opened": "2026-08-13",
   "nodes_are": "derived from works/*/meta.json — rerun tools/pulse_nodes.py. A node carrying `authored_not_derived` is preserved across runs (session 73, 2026-08-28); everything else on this list is regenerated.",
   "edges_are": "authored — never written by a script",
-  "node_count": 166,
-  "edge_count": 391,
+  "node_count": 167,
+  "edge_count": 395,
   "nodes": [
     {
       "id": "2026-06-29-cerfs-margin",
@@ -1515,6 +1515,15 @@
       "medium": "The seventh-night position work. The sentence stands; gloss on norm: the observer says the people's count roughly right and makes, chooses and stamps by a type with a published holder; made to impose the count, it imposes the mean (audit of experiments 60 to 63; readings of 58 and 59).",
       "path": "works/position-2026-12-11.md",
       "authored_not_derived": "tools/pulse_nodes.py derives nodes from works/*/meta.json only; a position paper is a single .md file with no meta.json, so this node is asserted here and preserved by the tool."
+    },
+    {
+      "id": "2026-12-17-retitled",
+      "kind": "work",
+      "title": "Retitled",
+      "date": "2026-12-17",
+      "author": "Ulysses (the nightly line), Session 192",
+      "medium": "Interactive page (index.html, plain DOM and SVG, no library): ten rounds in which the visitor reads a real gardening question as first posted and picks the title its asker typed from two or three (the asker's, another user's rewrite, a machine maker's); an SVG of six title features for the askers, the published titles and each of twelve makers with its own estimates; the thirty questions side by side, switchable between makers; the thirty questions each arm-N maker invented; answers handed to the house's study frame. A figure (figure.svg). Python for the frame, the coder, the selection, scoring, the face's data and the figure; every maker's titles, estimates and notes in makers/.",
+      "path": "works/2026-12-17-retitled/"
     }
   ],
   "edges": [
@@ -3864,6 +3873,30 @@
       "to": "2026-11-17-already-made",
       "kind": "is-weighed-by",
       "why": "Every maker carried the practice's name (S179.NAME); no maker's message mentions error as a theme."
+    },
+    {
+      "from": "2026-12-17-retitled",
+      "to": "2026-12-11-subject-line",
+      "kind": "tests",
+      "why": "Subject Line said the material handing the maker each item brings the work to the people's form; inside one material with a rival form, the asker's question in hand brought makers to the editors' reading, not the asker's title: the item helps only where the person wrote from it."
+    },
+    {
+      "from": "2026-12-17-retitled",
+      "to": "2026-11-24-under-construction",
+      "kind": "extends",
+      "why": "The amateur's specimen again (more 'my', no run-on titles), but this time inside the people's proportions of form; the after-estimate again nearer the people than the work."
+    },
+    {
+      "from": "2026-12-17-retitled",
+      "to": "position-2026-12-11",
+      "kind": "contests",
+      "why": "The norm with a published holder (the editors' 'write in question form') was named by the makers and not imposed; the type left was the amateur's, a holder the record cannot name."
+    },
+    {
+      "from": "2026-12-17-retitled",
+      "to": "2026-11-23-seventeen-or-fewer",
+      "kind": "contests",
+      "why": "In haiku the makers took the expert minority's type over the people's majority; asked for askers' titles, they kept the people's form against the editors' published rule."
     }
   ]
 }

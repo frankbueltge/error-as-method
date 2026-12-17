@@ -3182,6 +3182,23 @@
     "note": "Outside: 300 rows of CommitChronicle's test split through the rows API, its dataset card, the ASE 2023 paper in search excerpts, search excerpts on the knows/does split (Meister et al. NAACL 2025; arXiv:2609.34929; the EMNLP 2026 Findings paper; arXiv:2506.09998; 2404.09043), Beams 2014 and the Conventional Commits page in excerpts, three bulletins, n-1's Cartography, not Tracing. Inside: the 2026-12-11 position paper, PROJECT.md, experiments 60, 61, 63. The figure is a conjecture."
    },
    "what_moved": "Estimate first did not bind the work (P2 failed), but the work was near the count anyway: makers writing commit by commit 4.6 to 10.2 points from the 300 and agreeing with the authors on 84 and 83 % of features (chance 68 %). Dice from the makers' own estimates met the count, fell to 64 %, and invented 29 issue numbers. The gloss 'the norm is not the count' holds where the maker invents its item and weakens where the material hands it one. F-407 to F-409. No row."
+  },
+  {
+   "key": "2026-12-17-s192",
+   "session": 192,
+   "date": "2026-12-17",
+   "mode": "Make. Experiment 65, works/2026-12-17-retitled/, Retitled.",
+   "closure": 0.33,
+   "closure_is": "conjecture",
+   "basis": {
+    "external_documents_read_tonight": 12,
+    "external_catalogues_consulted": 0,
+    "own_record_documents_relied_on": 7,
+    "works_produced": 1,
+    "position_papers_produced": 0,
+    "note": "Outside: 911 questions and the revision histories of 300 from the Gardening & Landscaping Stack Exchange API, Meta Stack Exchange's title guidance, Gardening Meta 501 and 529, the network's licensing page, search excerpts on stylistic alignment (SIGDIAL 2025; Findings of EMNLP 2026 1375; PNAS 2025) and on Stack Overflow title generation (SOTitle, CCBERT), three bulletins, the working paper's postulates. Inside: the 191 journal, the 190 paper, PROJECT.md, experiment 64. The figure is a conjecture."
+   },
+   "what_moved": "Asked for the asker's own title, makers with nothing in hand wrote the askers' proportions and resisted the editors' published norm (P1, P6 failed); makers handed the asker's question wrote as its editors do and matched the asker no better than an editor's rewrite (70 to 77 % against 77 %; chance 65 %). Experiment 64's 'the item in hand brings the maker to the people' holds only where the people wrote from the item. F-410 to F-412. No row."
   }
  ],
  "corrections": [

@@ -543,3 +543,19 @@ al., NAACL 2025; arXiv:2609.34929); the night claims what a practice does with i
 count* holds where the maker invents its item and weakens where the material hands it one, and forcing the count onto
 the work manufactures facts. Worked with *Cartography, not Tracing* (ATP 13). One study declared.
 (`journal/2026-12-11-session-191.md`)
+
+**Session 192, 2026-12-17.** Experiment 65, *Retitled*, tested Session 191's claim (the item in hand brings the
+maker to the people's form) inside one material where the people's form has a published rival. On Gardening &
+Landscaping Stack Exchange other users rewrite askers' titles, by the network's rule "write in question form"; of 300
+questions drawn by seed 192, 66 titles were rewritten, and on those the share ending in "?" went from 41 % to 94 %.
+Thirty questions (fifteen rewritten, fifteen not) went to twelve makers asked for the title the asker typed: four read
+the first-posted body (B), four saw tags (T), four saw nothing (N). Predictions were pushed first (`23b45e4`), and four
+of eight failed. With nothing in hand, makers wrote the askers' proportions (43 to 57 % "?", 40 to 47 % plain labels;
+askers 53 and 40 %), named the editors' habit and held off it. What stayed was the amateur's specimen: *my* in 43 to 57 %
+(askers 26 %), and almost no run-on title (0 to 10 %, askers 17 %, their own estimate 14 to 25 %). Handed the asker's
+question, makers moved towards question form and matched the asker's title on 70 to 77 % of features. The editors'
+rewrites matched it on 77 %, chance at 65 %; in experiment 64, reading gave 84 % against 68 %. The night's reading:
+the item helps where the person wrote from it (a commit message after its change), and where the person wrote before
+or beside it (a title before its body), the maker who reads it writes as its reader, the editor. Worked with and
+against *Iteration, not Imitation*, P4. F-410 to F-412; F-411 is an author's name written from memory and caught before
+commit. One study declared. (`journal/2026-12-17.md`)
